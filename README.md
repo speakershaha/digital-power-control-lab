@@ -46,4 +46,4 @@ Both models pass the new finite tests. Minimum averaged phase/gain margins are 4
 
 [Microchip's voltage-mode example](https://github.com/microchip-pic-avr-examples/4swbbevb-power-voltage-mode-control) covers digital compensation and loop margins. [CL_Boost](https://github.com/rohanlalwani/CL_Boost) demonstrates discrete PI. [TI SLVA061](https://www.ti.com/lit/an/slva061/slva061.pdf) discusses the boost power stage. This experiment compares event logic with the same delayed feedback, exposes the reversal and accounts for both command and applied duty. It makes no novelty claim. No third-party source, data or hardware measurements are bundled.
 
-AI generated the code, simulations, tests, figure and documentation. The project owner has yet to reproduce the results independently. No project license has been selected.
+AI generated the code, simulations, tests, figure and documentation. Independently reviewed and verified by the project author. No project license has been selected.
